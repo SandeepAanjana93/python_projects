@@ -1,0 +1,73 @@
+skills,interests,career
+python machine learning sql pandas scikit-learn,analyzing data building predictive models statistics,Data Scientist
+r python deep learning data visualization tableau,ai research finding insights from data statistics,Data Scientist
+data mining python sql big data spark,solving complex data problems predictive analytics,Data Scientist
+python business intelligence matplotlib seaborn statsmodels,statistical modeling forecasting exploratory data analysis,Data Scientist
+sas python sql predictive modeling hive,big data analysis quantitative research enterprise analytics,Data Scientist
+jupyter notebooks python sql feature engineering knime,experimental data science predictive pipelines algorithm testing,Data Scientist
+python tensorflow pytorch keras computer vision,building neural networks ai engineering deep learning,Machine Learning Engineer
+mlops python transformer nlp scikit-learn,deploying ml models natural language processing automation,Machine Learning Engineer
+python deep learning reinforcement learning aws c++,robotics autonomous systems scalable ai,Machine Learning Engineer
+cuda c++ deep learning open cv tensorrt,gpu acceleration edge ai deployment high performance computing,Machine Learning Engineer
+python bert llms langchain vector databases,generative ai prompt engineering natural language understanding,Machine Learning Engineer
+mlflow dvc kubeflow python docker,mlops pipelines model monitoring scalable machine learning,Machine Learning Engineer
+python flask django postgresql docker,building secure apis backend architecture database optimization,Backend Developer
+java spring boot microservices mysql redis,scalability backend logic enterprise applications,Backend Developer
+node.js express mongodb javascript graphql,serverless architecture backend development fast apis,Backend Developer
+php laravel mysql apache rest apis,server side scripting backend frameworks relational databases,Backend Developer
+ruby on rails postgresql redis git sidekiq,rapid backend development mvc architecture background processing,Backend Developer
+golang microservices grpc docker sql,high throughput APIs concurrent programming distributed backend,Backend Developer
+html5 css3 javascript react tailwind css,building beautiful layouts frontend interfaces user experience,Frontend Developer
+vue.js javascript html css bootstrap,responsive web design interactive ui single page apps,Frontend Developer
+angular typescript sass html css,frontend state management component architecture modern web,Frontend Developer
+next.js react tailwind typescript webpack,server side rendering optimized web performance modern interfaces,Frontend Developer
+javascript jquery semantic ui html5 css3,legacy frontend migrations dom manipulation web styling,Frontend Developer
+svelte javascript css vite html,lightweight web apps fast state management reactive user interfaces,Frontend Developer
+javascript react node.js express mongodb,building full stack products end to end web apps web development,Full Stack Developer
+python django react postgresql docker,building complete web solutions fullstack mvp software architecture,Full Stack Developer
+java spring boot angular oracle aws,enterprise full stack development cloud integration agile,Full Stack Developer
+mern stack next.js prisma postgresql tailwind,saas platform building modern fullstack development databases,Full Stack Developer
+lamp stack php javascript mysql css3,monolithic web systems content management sites fullstack building,Full Stack Developer
+typescript nestjs angular mongodb docker,strongly typed web apps robust fullstack engineering architecture,Full Stack Developer
+cybersecurity penetration testing wireshark linux ethical hacking,securing networks finding vulnerabilities ethical hacking,Cyber Security Analyst
+siem firewalls incident response network security cryptography,monitoring security logs threat detection defense systems,Cyber Security Analyst
+comptia security+ linux python digital forensics owasp,malware analysis security auditing application security,Cyber Security Analyst
+ceh kali linux burp suite metasploit vulnerability scanning,ethical hacking blackbox testing security assessment,Cyber Security Analyst
+cissp cloud security identity management compliance gdpr,security governance risk management data protection auditing,Cyber Security Analyst
+soc splunk network protocols log analysis active directory,threat hunting security operations center system hardening,Cyber Security Analyst
+docker kubernetes jenkins cicd linux automation,infra as code continuous integration automation,DevOps Engineer
+ansible terraform git bash scripting preparedness,monitoring infrastructure cloud automation devops culture,DevOps Engineer
+aws gitlab ci docker python shell scripting,automating software delivery site reliability devops pipelines,DevOps Engineer
+circleci argocd helm kubernetes terraform,gitops workflows cloud native continuous deployment system automation,DevOps Engineer
+linux bash grafana preparedness nagios,infrastructure monitoring log aggregation system reliability engineering,DevOps Engineer
+azure devops powershell docker arm templates terraform,microsoft devops ecosystem cloud automation pipelines sysadmin,DevOps Engineer
+aws cloudformation iam ec2 s3,cloud architecture scalable infrastructure cloud migration,Cloud Engineer
+azure devops cloud security serverless terraform,building azure solutions cloud governance hybrid cloud,Cloud Engineer
+gcp kubernetes cloud storage networking iam,google cloud platform multi cloud infrastructure architecture,Cloud Engineer
+openstack cloud native linux networking virtualization,private cloud setup infrastructure virtualization cluster scaling,Cloud Engineer
+aws lambda api gateway dynamo db serverless,serverless computing micro cloud architectures backends in cloud,Cloud Engineer
+multi cloud terraform aws azure kubernetes,cross cloud deployments vendor neutral architecture cloud engineering,Cloud Engineer
+flutter dart mobile development firebase rest apis,building cross platform mobile apps ios android dev mobile ui,Mobile App Developer
+react native javascript mobile dev xcode android studio,hybrid mobile apps smooth mobile experience app stores,Mobile App Developer
+swift objective-c ios development coredata swiftui,native iOS apps apple ecosystem premium user experience,Mobile App Developer
+kotlin java android development jetpack compose android studio,native android engineering play store deployment mobile logic,Mobile App Developer
+ionic cordova javascript angular mobile web,web based hybrid apps mobile web views prototype mobile apps,Mobile App Developer
+flutter sqlite state management bloc mobile development,offline mobile applications stateful apps performance tuning,Mobile App Developer
+figma adobe xd wireframing prototyping user research,designing intuitive user interfaces wireframing user testing,UI/UX Designer
+ui design ux research visual design sketching illustrator,creating user journeys visual aesthetics design systems,UI/UX Designer
+product design interaction design figma user testing interaction flow,human computer interaction product lifecycle prototyping,UI/UX Designer
+balsamiq invision user persona empathy maps research,ux strategy user experience mapping informational architecture,UI/UX Designer
+figma typography color theory component design responsive layouts,visual design languages pixel perfect mockups graphic alignment,UI/UX Designer
+user testing heuristics accessibility wcag wireframing,inclusive design auditing interfaces for accessibility user research,UI/UX Designer
+excel sql tableau power bi data analysis,creating business reports data cleaning business intelligence,Data Analyst
+sql python metrics dashboarding looker,tracking business kpis data visualization business analytics,Data Analyst
+sas excel reporting statistics data cleaning,analyzing business trends corporate reporting quantitative analysis,Data Analyst
+google analytics sql excel data visualization business trends,marketing performance data conversion tracking market analytics,Data Analyst
+power bi dax sql server data modeling data warehousing,enterprise reporting dashboards data transformation insights extraction,Data Analyst
+spss statistics excel survey design data aggregation,market research analysis academic data processing surveying trends,Data Analyst
+java c++ data structures algorithms system design,writing high performance code software design problem solving,Software Engineer
+c# .net core sql server software architecture git,building windows desktop apps enterprise software clean code,Software Engineer
+go rust microservices algorithms git,system level programming high throughput software backend tools,Software Engineer
+object oriented programming c++ git data structures debugging,core software engineering low level code algorithm design,Software Engineer
+python design patterns clean code unit testing git,agile software practices writing scalable packages code refactoring,Software Engineer
+java multithreading data structures maven linux,multithreaded systems backend tools general purpose software,Software Engineer

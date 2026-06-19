@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAI | Professional Path Finder</title>
+    <!-- Use Plus Jakarta Sans for a premium tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h1>Career<span>AI</span></h1>
+            </div>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-container">
+        
+        <!-- Form Section -->
+        <section id="form-section" class="panel animated-enter">
+            <div class="panel-header">
+                <h2>Discover Your Optimal Career Path</h2>
+                <p>Provide your skills and interests below, and our AI engine will analyze your profile to recommend the best roles for you.</p>
+            </div>
+            
+            <form id="career-form" novalidate>
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="name" placeholder="E.g. Prince Patel" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="education">Highest Education</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <input type="text" id="education" placeholder="E.g. B.Tech in Computer Science" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label for="skills">Technical Skills</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-code"></i>
+                            <input type="text" id="skills" placeholder="E.g. Python, React, SQL, Figma" required>
+                        </div>
+                        <span class="help-text">Separate multiple skills with commas.</span>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label for="interests">Key Interests</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-lightbulb"></i>
+                            <input type="text" id="interests" placeholder="E.g. Building web apps, analyzing data, UI design" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="experience">Experience Level</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <select id="experience" required>
+                                <option value="" disabled selected>Select your level...</option>
+                                <option value="Fresher">Fresher (0 Years)</option>
+                                <option value="Intermediate">Intermediate (1-3 Years)</option>
+                                <option value="Senior">Senior (3+ Years)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="industry">Preferred Industry (Optional)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-building"></i>
+                            <input type="text" id="industry" placeholder="E.g. FinTech, Healthcare">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-footer">
+                    <button type="submit" class="btn btn-primary">
+                        <span>Analyze Profile</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Loading State -->
+        <section id="loading-section" class="panel hidden">
+            <div class="loader-container">
+                <div class="loader"></div>
+                <h3>Analyzing Profile Data</h3>
+                <p>Running multi-dimensional analysis against our ML career matrix...</p>
+            </div>
+        </section>
+
+        <!-- Results Dashboard -->
+        <section id="result-section" class="panel hidden">
+            <div class="dashboard-header">
+                <div class="header-content">
+                    <h2>Analysis Complete</h2>
+                    <p>Report generated for <strong id="user-display-name" class="text-primary">User</strong></p>
+                </div>
+                <div class="header-actions">
+                    <button id="download-json-btn" class="btn btn-secondary btn-sm" title="Export Raw Data">
+                        <i class="fa-solid fa-code"></i> JSON
+                    </button>
+                    <button id="download-pdf-btn" class="btn btn-outline btn-sm" title="Download Report">
+                        <i class="fa-solid fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+
+            <div id="pdf-export-content" class="export-wrapper">
+                <div class="report-branding hidden-on-web">
+                    <h2>CareerAI Profile Report</h2>
+                    <p>Confidential Career Alignment Analysis</p>
+                    <hr>
+                </div>
+                <div id="recommendations-container" class="recommendations-list">
+                    <!-- Cards will be injected here via JS -->
+                </div>
+            </div>
+
+            <div class="dashboard-footer">
+                <button id="back-btn" class="btn btn-secondary">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Refine Inputs</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
