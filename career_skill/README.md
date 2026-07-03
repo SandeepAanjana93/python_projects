@@ -1,6 +1,6 @@
 # AI Career Recommendation System 🤖💼
 
-Yeh ek complete end-to-end Machine Learning web application hai jo user ke **Skills** aur **Interests** ko analyze karke unhe top 3 career paths suggest karti hai. Isme backend par Python Flask aur ML predictions ke liye Random Forest Classifier algorithm ka use kiya gaya hai. Application ka frontend ab bilkul ek premium, professional SaaS product ki tarah design kiya gaya hai.
+This is a complete end-to-end Machine Learning web application that analyzes the user's **Skills** and **Interests** to suggest the top 3 career paths. The backend uses Python Flask and the Random Forest Classifier algorithm for ML predictions. The application's frontend is now designed exactly like a premium, professional SaaS product.
 
 ---
 
@@ -9,7 +9,7 @@ Yeh ek complete end-to-end Machine Learning web application hai jo user ke **Ski
 - **Frontend:** HTML5, CSS3 (Premium SaaS UI Design System, CSS Variables, Plus Jakarta Sans font), Vanilla JavaScript
 - **Backend:** Python Flask (Production-ready API architecture)
 - **Machine Learning:** Scikit-learn, TF-IDF Vectorizer, Random Forest Classifier
-- **Libraries:** Pandas, Numpy, html2pdf (PDF Reporting Ke liye)
+- **Libraries:** Pandas, Numpy, html2pdf (for PDF Reporting)
 
 ---
 
