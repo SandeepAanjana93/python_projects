@@ -56,11 +56,14 @@ Launch the local development server:
 ```bash
 uvicorn main:app --reload
 ```
-By default, the application will start on port `8000`.
+By default, the application will start on port `8000`. If port 8000 is in use, start on a different port:
+```bash
+uvicorn main:app --reload --port 8080
+```
 
 ### 4. Open the Web Application
-Open your web browser and navigate to:
-**[http://127.0.0.1:8000](http://127.0.0.1:8000)**
+Open your web browser and navigate to (adjust port if needed):
+**[http://127.0.0.1:8000](http://127.0.0.1:8000)** or **[http://127.0.0.1:8080](http://127.0.0.1:8080)**
 
 ---
 
